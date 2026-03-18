@@ -3,4 +3,10 @@
 This is official code base for D3VL and Waymo QA dataset. 
 
 TODO List:
-&#x2610; Release modified KITTI QA dataset on Huggingface
+
+- &#x2610; Release modified KITTI QA dataset on Huggingface 
+- &#x2610; Release Waymo QA dataset extension on Huggingface
+- &#x2610; Release dataset utilities on GitHub
+- &#x2610; Release demo code on GitHub
+- &#x2610; Release additional results on our Webpage
+- &#x2610; Release ArXiv paper
