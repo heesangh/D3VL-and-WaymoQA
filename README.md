@@ -1,6 +1,6 @@
 # [IEEE IV 2026] D3VL: Understanding Driving Scenes from 3D Time Series Data and Video with Language Models
 
-This is official code base for D3VL and Waymo QA dataset. 
+This is official repository for D3VL, Waymo Open Dataset QA extension, and KITTI QA v1.1
 
 TODO List:
 
