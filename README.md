@@ -4,7 +4,7 @@ This is official repository for D3VL, Waymo Open Dataset QA extension, and KITTI
 
 TODO List:
 
-- &#x2612; Release modified KITTI QA dataset on Huggingface 
+- &#x2611; Release modified KITTI QA dataset on Huggingface 
 - &#x2610; Release Waymo QA dataset extension on Huggingface
 - &#x2610; Release dataset utilities on GitHub
 - &#x2610; Release demo code on GitHub
