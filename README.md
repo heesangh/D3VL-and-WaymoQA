@@ -11,4 +11,4 @@ TODO List:
 - &#x2610; Release demo code on GitHub
 - &#x2611; Release additional results on our Webpage
 - &#x2610; Release ArXiv paper
-- &#x2610; Xplore proceedings
+- &#x2610; IEEE Xplore proceedings
