@@ -1,6 +1,6 @@
 # [IEEE IV 2026] D3VL: Understanding Driving Scenes from 3D Time Series Data and Video with Language Models
 
-This is official repository for D3VL, Waymo Open Dataset QA extension, and KITTI QA v1.1
+This is the official repository for D3VL and Waymo Open Dataset QA extension published at IEEE IV 2026. Details are available at our [website](https://automotivesafety-lvlm.github.io)
 
 TODO List:
 
