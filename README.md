@@ -2,6 +2,10 @@
 
 This is the official repository for D3VL and Waymo Open Dataset QA extension published at IEEE IV 2026. Details are available at our [website](https://automotivesafety-lvlm.github.io)
 
+WaymoQA extensions use Waymo Open Dataset **1.4.3**.
+
+
+
 TODO List:
 
 - &#x2611; Release modified KITTI QA dataset on Huggingface 
