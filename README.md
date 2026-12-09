@@ -4,6 +4,29 @@ This is the official repository for D3VL and Waymo Open Dataset QA extension pub
 
 WaymoQA extensions use Waymo Open Dataset **1.4.3**.
 
+Waymo Open Dataset & WaymoQA extension download:
+We use Waymo Open Dataset **1.4.3**. 
+
+1. your google account must be registered with Waymo Open Dataset. https://waymo.com/open/ and follow Access Waymo Open Dataset.
+2. https://console.cloud.google.com/storage/browser/waymo_open_dataset_v_1_4_3 then download individual files - training and testing
+3. File structure should be:
+     - WaymoQA:
+     | - training
+       | - segment-10017090168044687777_6380_000_6400_000_with_camera_labels.tfrecord
+       .
+       .
+       
+     | - testing
+       | - segment-10084636266401282188_1120_000_1140_000_with_camera_labels.tfrecord
+       .
+       .
+       
+     | - train.jsonl
+     | - test.jsonl
+   
+4. Environment setup
+   > uv pip install waymo-open-dataset-tf-2-6-0==1.4.8 
+
 
 
 TODO List:
@@ -14,5 +37,5 @@ TODO List:
 - &#x2610; Release dataset utilities on GitHub
 - &#x2610; Release demo code on GitHub
 - &#x2611; Release additional results on our Webpage
-- &#x2610; Release ArXiv paper
-- &#x2610; IEEE Xplore proceedings
+- &#x2611; Release ArXiv paper
+- &#x2611; IEEE Xplore proceedings
